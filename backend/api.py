@@ -20,6 +20,7 @@ from .recommendation import AGENTS_PATH, recommend
 
 DATABASE_PATH = Path(os.environ.get("RANDOM_PICK_DB_PATH", AGENTS_PATH.parent / "random-pick.sqlite3"))
 FRONTEND_DIST = AGENTS_PATH.parents[1] / "frontend" / "dist"
+MAP_WEIGHTS_PATH = AGENTS_PATH.with_name("map_weights.json")
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=80)]
 AgentId = Annotated[str, StringConstraints(min_length=1, max_length=40)]
 host_auth = HTTPBearer(auto_error=False)
@@ -60,10 +61,19 @@ class CreatedSession(BaseModel):
 
 
 def calculate(settings: SessionInput, previous_picks: list[str]) -> Result:
+    weights = {}
+    if settings.map_name:
+        maps = json.loads(MAP_WEIGHTS_PATH.read_text(encoding="utf-8"))["maps"]
+        map_key = settings.map_name.casefold()
+        weights = next(
+            (entry["weights"] for key, entry in maps.items() if map_key in (key, entry["name_ko"])),
+            {},
+        )
     try:
         draw = recommend(
             [participant.owned_agents for participant in settings.participants],
             fixed_picks=settings.fixed_picks,
+            map_weights=weights,
             previous_picks=previous_picks,
         )
     except ValueError as error:
