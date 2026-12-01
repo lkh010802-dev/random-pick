@@ -1,0 +1,185 @@
+{
+  "as_of": "2026-12-01",
+  "agents": [
+    {
+      "id": "astra",
+      "name_ko": "아스트라",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "breach",
+      "name_ko": "브리치",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "brimstone",
+      "name_ko": "브림스톤",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "chamber",
+      "name_ko": "체임버",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "clove",
+      "name_ko": "클로브",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "cypher",
+      "name_ko": "사이퍼",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "deadlock",
+      "name_ko": "데드록",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "fade",
+      "name_ko": "페이드",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "gekko",
+      "name_ko": "게코",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "harbor",
+      "name_ko": "하버",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "hush",
+      "name_ko": "허시",
+      "official_role": "duelist",
+      "position": "second_entry"
+    },
+    {
+      "id": "iso",
+      "name_ko": "아이소",
+      "official_role": "duelist",
+      "position": "second_entry"
+    },
+    {
+      "id": "jett",
+      "name_ko": "제트",
+      "official_role": "duelist",
+      "position": "entry"
+    },
+    {
+      "id": "kay-o",
+      "name_ko": "케이/오",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "killjoy",
+      "name_ko": "킬조이",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "miks",
+      "name_ko": "믹스",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "neon",
+      "name_ko": "네온",
+      "official_role": "duelist",
+      "position": "entry"
+    },
+    {
+      "id": "omen",
+      "name_ko": "오멘",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "phoenix",
+      "name_ko": "피닉스",
+      "official_role": "duelist",
+      "position": "second_entry"
+    },
+    {
+      "id": "raze",
+      "name_ko": "레이즈",
+      "official_role": "duelist",
+      "position": "entry"
+    },
+    {
+      "id": "reyna",
+      "name_ko": "레이나",
+      "official_role": "duelist",
+      "position": "second_entry"
+    },
+    {
+      "id": "sage",
+      "name_ko": "세이지",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "skye",
+      "name_ko": "스카이",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "sova",
+      "name_ko": "소바",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "tejo",
+      "name_ko": "테호",
+      "official_role": "initiator",
+      "position": "initiator"
+    },
+    {
+      "id": "veto",
+      "name_ko": "비토",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "viper",
+      "name_ko": "바이퍼",
+      "official_role": "controller",
+      "position": "smokes"
+    },
+    {
+      "id": "vyse",
+      "name_ko": "바이스",
+      "official_role": "sentinel",
+      "position": "sentinel"
+    },
+    {
+      "id": "waylay",
+      "name_ko": "웨이레이",
+      "official_role": "duelist",
+      "position": "entry"
+    },
+    {
+      "id": "yoru",
+      "name_ko": "요루",
+      "official_role": "duelist",
+      "position": "second_entry"
+    }
+  ]
+}
